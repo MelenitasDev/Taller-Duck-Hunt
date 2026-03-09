@@ -1,10 +1,10 @@
 # Duck Hunt Game - Taller Práctico
 
-Este proyecto es el resultado del taller práctico **"Creamos un Duck Hunt desde cero"**, realizado en colaboración con la universidad **Epitech**.
+Este proyecto es el resultado del taller práctico **"Creamos un Duck Hunt desde cero"**, realizado en colaboración con la universidad [Epitech](https://epitechspain.es/grado-informatica/).
 
 ## Sobre el proyecto
 
-Este es un proyecto educativo diseñado para que los alumnos de **primer año de la universidad** se inicien en el desarrollo de videojuegos con Unity. El objetivo es recrear la mecánica básica del clásico "Duck Hunt", donde los jugadores deben clicar sobre patos que se mueven por la pantalla para ganar puntos.
+Este es uno de los proyectos prácticos que realizan los alumnos del **primer año del grado de informática**, pero enfocado en el motor de videojuegos **Unity**. El objetivo es recrear la estructura básica del clásico "Duck Hunt", donde los jugadores deben clicar sobre patos que se mueven por la pantalla para ganar puntos.
 
 ## Contenido
 
